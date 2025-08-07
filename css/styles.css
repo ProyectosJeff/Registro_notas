@@ -1,0 +1,203 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Fondo con degradado profesional */
+    background: linear-gradient(135deg, #1abc9c, #3498db);
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Contenedor del Login centrado */
+#login-container {
+    max-width: 400px;
+    padding: 3rem;
+    background-color: rgba(255, 255, 255, 0.95); /* Fondo semitransparente */
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Títulos y botones */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+}
+
+#login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Bordes más redondeados */
+    box-sizing: border-box;
+}
+
+#login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+#login-container button:hover {
+    background-color: #2980b9;
+}
+
+/* ... (resto de los estilos para la app, sin cambios sustanciales) ... */
+
+#app-container {
+    display: none;
+    width: 100%;
+    max-width: 1100px;
+}
+
+main {
+    padding: 2rem;
+    margin: 20px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 1.5rem;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px 8px 0 0;
+}
+
+#logout-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#logout-btn:hover {
+    background-color: #c0392b;
+}
+
+#nota-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 2rem;
+    align-items: center;
+}
+
+#nota-form input {
+    flex: 1;
+    min-width: 120px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.btn-agregar {
+    padding: 10px 15px;
+    font-size: 14px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-agregar:hover {
+    background-color: #2980b9;
+}
+
+#tabla-notas {
+    width: 100%;
+    border-collapse: separate; /* Borde más profesional */
+    border-spacing: 0;
+    margin-bottom: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#tabla-notas th, #tabla-notas td {
+    border: 1px solid #e0e6ed; /* Líneas más sutiles */
+    padding: 12px;
+    text-align: center;
+}
+
+#tabla-notas th {
+    background-color: #34495e;
+    color: white;
+    text-transform: uppercase;
+}
+
+#tabla-notas tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+#tabla-notas .aprobado {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+#tabla-notas .desaprobado {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.actions button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+#borrar-registros {
+    background-color: #e74c3c;
+}
+
+#borrar-registros:hover {
+    background-color: #c0392b;
+}
+
+#exportar-excel {
+    background-color: #2ecc71;
+}
+
+#exportar-excel:hover {
+    background-color: #27ae60;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    width: 100%;
+}

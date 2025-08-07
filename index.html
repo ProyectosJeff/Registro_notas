@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Notas - Centro Educativo Innova</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div id="login-container">
+        <h2>Ingresar al Sistema</h2>
+        <form id="login-form">
+            <input type="text" id="username" placeholder="Usuario" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <button type="submit">Ingresar</button>
+        </form>
+        <p id="error-message">Usuario o contraseña incorrectos.</p>
+    </div>
+
+    <div id="app-container">
+        <header>
+            <h1>Registro de Notas</h1>
+            <button id="logout-btn">Cerrar Sesión</button>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <h2>Registrar Alumno</h2>
+                <form id="nota-form">
+                    <input type="text" id="nombre-alumno" placeholder="Nombre del Alumno" required>
+                    <input type="number" id="parcial1" placeholder="Parcial 1" min="0" max="20" required>
+                    <input type="number" id="parcial2" placeholder="Parcial 2" min="0" max="20" required>
+                    <input type="number" id="parcial3" placeholder="Parcial 3" min="0" max="20" required>
+                    <input type="number" id="parcial4" placeholder="Parcial 4" min="0" max="20" required>
+                    <button type="submit" class="btn-agregar">Agregar Nota</button>
+                </form>
+            </section>
+
+            <section class="table-section">
+                <h2>Listado de Notas</h2>
+                <table id="tabla-notas">
+                    <thead>
+                        <tr>
+                            <th>Nombre del Alumno</th>
+                            <th>P1</th>
+                            <th>P2</th>
+                            <th>P3</th>
+                            <th>P4</th>
+                            <th>Promedio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+                <div class="actions">
+                    <button id="borrar-registros">Borrar Todos los Registros</button>
+                    <button id="exportar-excel">Exportar a Excel</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Centro Educativo Innova | Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="lib/xlsx.full.min.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/notas.js"></script>
+</body>
+</html>
